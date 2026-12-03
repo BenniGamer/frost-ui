@@ -1,0 +1,21 @@
+{
+  "name": "frost-ui",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "FrostUI": {
+        "$path": "src/FrostUI"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts",
+        "FrostUIExample": {
+          "$path": "examples/StarterHud.client.lua"
+        }
+      }
+    }
+  }
+}

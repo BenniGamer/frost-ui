@@ -1,0 +1,11 @@
+[package]
+name = "bennigamer/frost-ui"
+description = "Frost Glass UI kit and layout-overlap tests for Roblox (Luau)"
+version = "0.1.0"
+license = "MIT"
+authors = ["Bennet Nonnweiler"]
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+exclude = ["tests", "examples", "*.md"]
+
+[dependencies]
